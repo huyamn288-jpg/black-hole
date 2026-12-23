@@ -1,0 +1,6 @@
+{
+	"model": {
+		"type": "minecraft:model",
+		"model": "sphere-remote:item/black_voxel"
+	}
+}
